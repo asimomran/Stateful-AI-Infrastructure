@@ -308,6 +308,25 @@ Built as part of an advanced cloud + AI system project.
 
 ---
 
+
+---
+
+## Screenshots
+
+### Architecture Diagram
+![Serverless Stateful AI Architecture](screenshots/architecture-diagram.png)
+
+### AWS Lambda Function & Test Execution
+![AWS Lambda ai-agent Test](screenshots/lambda-ai-agent-test.jpg)
+
+### AWS API Gateway Route (`POST /chat`)
+![AWS API Gateway Route](screenshots/api-gateway-chat-route.jpg)
+
+### Postman API Response (`POST /dev/chat`)
+![Postman API 200 OK Response](screenshots/postman-api-response.jpg)
+
+---
+
 ## ⭐ If you found this useful
 
 Give it a star ⭐ and explore further improvements!
